@@ -123,3 +123,4 @@ Yes. The bundled emulator runs as a software controller that Studio 5000 reaches
 Rockwell Studio 5000 and RSLogix 5000 are trademarks of Rockwell Automation, Inc. Product names and firmware revisions referenced here belong to their respective owners. Screens, menus, and dialog labels may differ between Studio 5000 releases.
 
 <!-- m:fd28497f3a -->
+
